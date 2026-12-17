@@ -12,6 +12,7 @@ import { Payment } from '@/models/Payment';
 import { PERIOD_DAYS, type PlanKey } from '@/lib/plans';
 import { randomCode } from '@/lib/helpers';
 import savoySummerset from '@/content/imports/savoy-summerset-hotel.json';
+import fullmoonHotels from '@/content/imports/fullmoon-hotels-owerri.json';
 
 type Tag = 'chef' | 'spicy' | 'vegetarian' | 'new' | 'popular';
 
@@ -50,7 +51,7 @@ export interface VenueImport {
 }
 
 /** Every curated venue file. Add new ones here after dropping the JSON into content/imports. */
-export const VENUE_IMPORTS: VenueImport[] = [savoySummerset as VenueImport];
+export const VENUE_IMPORTS: VenueImport[] = [savoySummerset as VenueImport, fullmoonHotels as VenueImport];
 
 export const findVenueImport = (key: string) => VENUE_IMPORTS.find((v) => v.key === key) || null;
 
