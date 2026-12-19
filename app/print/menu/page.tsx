@@ -47,7 +47,7 @@ export default async function PrintMenuPage({ searchParams }: { searchParams: SP
     const url = menuUrl(await appUrl(), spot.slug);
     const qr = showQr ? await qrDataUrl(url) : null;
     const where = [spot.address, locationOf(spot)].filter(Boolean).join(', ');
-    const contact = [spot.phone, spot.website?.replace(/^https?:\/\//, '').replace(/\/$/, '')].filter(Boolean).join('  ·  ');
+    const metaParts = [where, spot.phone, spot.website?.replace(/^https?:\/\//, '').replace(/\/$/, '')].filter(Boolean) as string[];
     const note = spot.reservations?.note;
     const opt = (k: string, v: string) => {
         const q = new URLSearchParams({ ...(sp.spot ? { spot: sp.spot } : {}), cols: String(cols), desc: showDesc ? '1' : '0', qr: showQr ? '1' : '0', soldout: showSoldOut ? '1' : '0', [k]: v });
@@ -72,6 +72,7 @@ export default async function PrintMenuPage({ searchParams }: { searchParams: SP
                 .pm .head h1 { font-family:'Fraunces',serif; font-style:italic; font-weight:600; font-size:40px; margin:0; line-height:1.1; }
                 .pm .head .tag { font-family:'Fraunces',serif; font-style:italic; color:#c2410c; font-size:17px; margin-top:4px; }
                 .pm .head .meta { font-size:12.5px; color:#7a6358; margin-top:8px; letter-spacing:.2px; }
+                .pm .head .meta .nw { white-space:nowrap; }
                 .pm .cols { column-count:${cols}; column-gap:12mm; }
                 .pm section { margin-bottom:7mm; }
                 .pm h2 { break-after:avoid; page-break-after:avoid; font-size:14px; letter-spacing:2.2px; text-transform:uppercase; color:#c2410c; font-weight:700; margin:0 0 3mm; padding-bottom:1.5mm; border-bottom:1px solid #f0e2d3; }
@@ -115,7 +116,13 @@ export default async function PrintMenuPage({ searchParams }: { searchParams: SP
                     {spot.logo && <img src={spot.logo} alt="" />}
                     <h1>{spot.name}</h1>
                     {spot.tagline && <div className="tag">{spot.tagline}</div>}
-                    {(where || contact) && <div className="meta">{[where, contact].filter(Boolean).join('  ·  ')}</div>}
+                    {metaParts.length > 0 && (
+                        <div className="meta">
+                            {metaParts.map((m, i) => (
+                                <span key={i}>{i > 0 && '  ·  '}<span className={m === where ? undefined : 'nw'}>{m}</span></span>
+                            ))}
+                        </div>
+                    )}
                 </div>
 
                 {sections.length ? (
