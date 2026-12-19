@@ -67,6 +67,7 @@ export default async function AdminImports() {
                                                 <>
                                                     <span className={`pill ${active ? 'pill-featured' : 'pill-soft'}`}>{active ? 'Live' : 'Imported'}</span>
                                                     <br /><small className="text-muted-dn">{live} items live{active && spot.subscription?.currentPeriodEnd ? ` · until ${fmtDate(spot.subscription.currentPeriodEnd)}` : ''}</small>
+                                                    <br /><Link href={`/print/menu?spot=${spot.slug}`} target="_blank"><small><i className="fas fa-file-pdf me-1"></i>Print menu</small></Link>
                                                 </>
                                             ) : (
                                                 <span className="pill pill-soft">Not imported</span>

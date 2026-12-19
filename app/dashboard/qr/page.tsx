@@ -33,6 +33,7 @@ export default async function QrPage() {
                     <div className="d-flex gap-2 flex-wrap">
                         <a className="btn-dn" href="/api/qr"><i className="fas fa-download"></i> Download PNG</a>
                         <Link className="btn-dn-outline" href="/print/qr" target="_blank"><i className="fas fa-print"></i> Print table cards</Link>
+                        <Link className="btn-dn-outline" href="/print/menu" target="_blank"><i className="fas fa-file-pdf"></i> Print menu (PDF)</Link>
                         <Link className="btn-dn-outline" href={`/m/${spot.slug}`} target="_blank"><i className="fas fa-mobile-screen"></i> Open menu</Link>
                     </div>
                 </div>
