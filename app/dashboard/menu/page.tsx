@@ -20,7 +20,10 @@ export default async function MenuPage({ searchParams }: { searchParams: Promise
                 <div className="card-dn">
                     <div className="card-head">
                         <h5><i className="fas fa-book-open me-2 text-primary-dn"></i>Your menu <small className="text-muted-dn fw-normal">({items.length} items)</small></h5>
-                        <Link href={`/m/${spot.slug}`} target="_blank" className="btn-dn-outline btn-sm-dn"><i className="fas fa-mobile-screen"></i> Preview</Link>
+                        <div className="d-flex gap-2">
+                            <Link href={`/m/${spot.slug}`} target="_blank" className="btn-dn-outline btn-sm-dn"><i className="fas fa-mobile-screen"></i> Preview</Link>
+                            <Link href="/print/menu" target="_blank" className="btn-dn-outline btn-sm-dn"><i className="fas fa-file-pdf"></i> Print / PDF</Link>
+                        </div>
                     </div>
                     {!items.length && (
                         <div className="text-center py-4"><i className="fas fa-bowl-food fa-2x text-primary-dn mb-2"></i><p className="text-muted-dn">Your menu is empty. Add your first dish using the form.</p></div>
