@@ -83,6 +83,13 @@ export default async function QrMenuPage({ params, searchParams }: { params: Par
                     </div>
                 </header>
 
+                {spot.reservations?.note && (
+                    <div className="qm-note" style={{ margin: '12px 16px 0', padding: '10px 14px', background: '#fff', borderRadius: 12, fontSize: 13, color: '#7a6358', lineHeight: 1.45 }}>
+                        <i className="fas fa-circle-info me-1" style={{ color: 'var(--dn-primary)' }}></i>
+                        {spot.reservations.note}
+                    </div>
+                )}
+
                 {categories.length ? (
                     <QrMenuClient categories={categories} items={plain(items) as never} />
                 ) : (
