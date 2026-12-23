@@ -85,7 +85,7 @@ export default async function AdminImports() {
                                             </form>
                                             {spot && (
                                                 <form action={syncVenuePricesAction.bind(null, v.key)} className="mt-2">
-                                                    <ConfirmButton message={`Update prices, names and order on ${v.spot.name}'s live menu from the file, and add any new items? Nothing is deleted; photos and owner-added items stay as they are.`} className="btn-dn-outline btn-sm-dn">
+                                                    <ConfirmButton message={`Update prices, names and order on ${v.spot.name}'s live menu from the file, add new items and delete the ones the file lists as removed? Photos and owner-added items stay as they are.`} className="btn-dn-outline btn-sm-dn">
                                                         <i className="fas fa-tags"></i> Update menu from file
                                                     </ConfirmButton>
                                                 </form>

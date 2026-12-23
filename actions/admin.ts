@@ -132,7 +132,7 @@ export async function syncVenuePricesAction(key: string): Promise<void> {
     }
     revalidatePath('/', 'layout');
     const added = r!.added.length ? ` Added ${r!.added.length}: ${r!.added.slice(0, 5).join(', ')}${r!.added.length > 5 ? '…' : ''}.` : '';
-    redirect(flashUrl('/admin/imports', 'success', `${r!.spotName}: ${r!.changed} items updated, ${r!.renamed} renamed (${r!.matched} matched).${added}`));
+    redirect(flashUrl('/admin/imports', 'success', `${r!.spotName}: ${r!.changed} items updated, ${r!.renamed} renamed, ${r!.removed} removed (${r!.matched} matched).${added}`));
 }
 
 /** Hide the post-import notice (and the temporary password) once the admin has noted it. */
