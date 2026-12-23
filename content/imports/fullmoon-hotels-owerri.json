@@ -136,7 +136,7 @@
   {
    "category": "Breakfast",
    "name": "Breakfast Buffet",
-   "price": 11025,
+   "price": 15000,
    "description": "Served at the restaurant from 6:30am to 10:30am every day.",
    "tags": [
     "popular"
@@ -145,68 +145,68 @@
   {
    "category": "Breakfast",
    "name": "Boiled Yam, Plantain or Potatoes",
-   "price": 5250
+   "price": 4500
   },
   {
    "category": "Breakfast",
    "name": "Fried Yam, Plantain or Potatoes",
-   "price": 4725
+   "price": 4500
   },
   {
    "category": "Breakfast",
    "name": "French Fries",
-   "price": 4200
+   "price": 4500
   },
   {
    "category": "Breakfast",
    "name": "Sausages",
-   "price": 2625
+   "price": 3000
   },
   {
    "category": "Breakfast",
    "name": "Bacon",
-   "price": 1575
+   "price": 4000
   },
   {
    "category": "Breakfast",
    "name": "Baked Beans",
-   "price": 5250
+   "price": 3000
   },
   {
    "category": "Breakfast",
    "name": "Fried or Boiled Eggs (2 eggs)",
-   "price": 4200
+   "price": 3000
   },
   {
    "category": "Breakfast",
    "name": "Omelette",
-   "price": 4200,
+   "price": 3500,
    "description": "Plain, tomato or Spanish."
   },
   {
    "category": "Breakfast",
    "name": "Egg Sauce or Fish Sauce",
-   "price": 3675
+   "price": 3500
   },
   {
    "category": "Breakfast",
    "name": "Kidney and Liver Sauce",
-   "price": 6825
+   "price": 6500
   },
   {
    "category": "Breakfast",
    "name": "Moi Moi",
-   "price": 3675
+   "price": 2000
   },
   {
    "category": "Breakfast",
    "name": "Pancake",
-   "price": 1575
+   "price": 5000
   },
   {
    "category": "Salads",
    "name": "Mixed Vegetable Salad",
-   "price": 8400,
+   "price": 8000,
    "description": "Cucumber, lettuce, cabbage and tomato with Thousand Island dressing.",
    "tags": [
     "vegetarian"
@@ -221,7 +221,7 @@
   {
    "category": "Salads",
    "name": "Russian Salad",
-   "price": 10500,
+   "price": 8500,
    "description": "Parboiled diced Irish potato, carrot and green beans with mayonnaise dressing.",
    "tags": [
     "vegetarian"
@@ -230,7 +230,7 @@
   {
    "category": "Salads",
    "name": "Coleslaw",
-   "price": 3150,
+   "price": 3000,
    "description": "Carrot and cabbage with mayonnaise dressing.",
    "tags": [
     "vegetarian"
@@ -239,7 +239,7 @@
   {
    "category": "Salads",
    "name": "Green Salad",
-   "price": 7875,
+   "price": 7000,
    "description": "Lettuce, green pepper and green olives with vinaigrette.",
    "tags": [
     "vegetarian"
@@ -248,7 +248,7 @@
   {
    "category": "Soups & Native Corner",
    "name": "Catfish Pepper Soup",
-   "price": 9975,
+   "price": 12000,
    "description": "Hot pepper soup with catfish, prepared with plantain or yam.",
    "tags": [
     "spicy"
@@ -257,7 +257,7 @@
   {
    "category": "Soups & Native Corner",
    "name": "Isi Ewu",
-   "price": 16800,
+   "price": 19500,
    "description": "Goat head cooked with African spices and garnished with African vegetables.",
    "tags": [
     "popular"
@@ -266,13 +266,13 @@
   {
    "category": "Soups & Native Corner",
    "name": "Nkwobi",
-   "price": 10500,
+   "price": 9000,
    "description": "Cow head or cow tail cooked with African spices."
   },
   {
    "category": "Sandwiches & Burgers",
    "name": "Full Moon Burger",
-   "price": 11025,
+   "price": 13000,
    "description": "Beef on a soft sesame bun with lettuce, tomato, onion rings and mayonnaise, topped with cheese, fried egg or bacon.",
    "tags": [
     "chef"
@@ -281,37 +281,37 @@
   {
    "category": "Sandwiches & Burgers",
    "name": "Full Moon Club Sandwich",
-   "price": 11025,
+   "price": 12500,
    "description": "Triple-decker with lettuce, mayonnaise and sliced chicken breast, served with chips."
   },
   {
    "category": "Sandwiches & Burgers",
    "name": "Mini Club Sandwich",
-   "price": 6825,
+   "price": 7500,
    "description": "Double-decker sandwich served with chips."
   },
   {
    "category": "Pasta",
    "name": "Chinese Noodles",
-   "price": 7875,
+   "price": 7500,
    "description": "Noodles sautéed with spring onions, red chilli and carrots, with your choice of egg."
   },
   {
    "category": "Main Courses",
    "name": "Chicken Curry",
-   "price": 8925,
+   "price": 12000,
    "description": "Chicken sautéed with curry, ginger, boiled egg and garlic, served with stewed rice."
   },
   {
    "category": "Main Courses",
    "name": "Mixed Grill",
-   "price": 10500,
+   "price": 15000,
    "description": "Traditional Nigerian skewers grilled over an open fire with spicy African herbs."
   },
   {
    "category": "Main Courses",
    "name": "Full Moon Chef's Special Braised",
-   "price": 10500,
+   "price": 13500,
    "description": "Assorted proteins with your choice of carbohydrate.",
    "tags": [
     "chef"
@@ -320,79 +320,79 @@
   {
    "category": "Main Courses",
    "name": "Chicken Brochette",
-   "price": 9975,
+   "price": 13000,
    "description": "Marinated chicken skewer with vegetables and French fries or fried rice."
   },
   {
    "category": "Main Courses",
    "name": "Grilled Prawns",
-   "price": 13125,
+   "price": 22000,
    "description": "With fried rice or potatoes and peri-peri sauce."
   },
   {
    "category": "Main Courses",
    "name": "Grilled Fillet Steak",
-   "price": 10500,
+   "price": 22000,
    "description": "Grilled to your taste with rosemary tomatoes, roasted vegetables and mustard sauce."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Chicken",
-   "price": 13781,
+   "price": 13500,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Turkey",
-   "price": 14883,
+   "price": 15000,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Croaker Fish",
-   "price": 13781,
+   "price": 15000,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Beef",
-   "price": 13781,
+   "price": 12500,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Assorted Meat",
-   "price": 14883,
+   "price": 12500,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Cow Tail or Cow Leg",
-   "price": 13781,
+   "price": 13000,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Goat Meat",
-   "price": 13781,
+   "price": 13500,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Dry Fish",
-   "price": 14883,
+   "price": 14000,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Meal with Fresh Catfish",
-   "price": 14883,
+   "price": 14500,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
    "category": "Nigerian Delights",
    "name": "Full Moon Riverside Delight",
-   "price": 17850,
+   "price": 19500,
    "tags": [
     "chef"
    ]
@@ -400,32 +400,32 @@
   {
    "category": "Nigerian Delights",
    "name": "Unripe Plantain Pottage with Dry Fish",
-   "price": 13500
+   "price": 9500
   },
   {
    "category": "Nigerian Delights",
    "name": "Sweet Potato or Yam Pottage with Dry Fish",
-   "price": 10500
+   "price": 10000
   },
   {
    "category": "Shawarma & Grills",
    "name": "Chicken Shawarma",
-   "price": 5250
+   "price": 6500
   },
   {
    "category": "Shawarma & Grills",
    "name": "Beef Shawarma",
-   "price": 5250
+   "price": 5500
   },
   {
    "category": "Shawarma & Grills",
    "name": "Combo Shawarma",
-   "price": 8400
+   "price": 8500
   },
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Gizzard",
-   "price": 8925,
+   "price": 8000,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -434,7 +434,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Chicken",
-   "price": 8925,
+   "price": 9000,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -443,7 +443,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Beef",
-   "price": 8925,
+   "price": 8500,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -452,7 +452,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Cow Head",
-   "price": 8925,
+   "price": 8500,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -461,7 +461,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Goat Meat",
-   "price": 9450,
+   "price": 9500,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -470,7 +470,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Peppered Snail",
-   "price": 9450,
+   "price": 12000,
    "description": "Garnished with vegetables.",
    "tags": [
     "spicy"
@@ -479,7 +479,7 @@
   {
    "category": "Shawarma & Grills",
    "name": "Barbecue Catfish (Point & Kill)",
-   "price": 22050,
+   "price": 24000,
    "description": "Choose your fish, grilled to order.",
    "tags": [
     "popular"
@@ -488,27 +488,27 @@
   {
    "category": "Bakery & Snacks",
    "name": "Full Moon Loaf",
-   "price": 2300
+   "price": 2500
   },
   {
    "category": "Bakery & Snacks",
    "name": "Coconut Bread",
-   "price": 1900
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Butter Bread",
-   "price": 1900
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Sardine Bread",
    "price": 2000
   },
   {
    "category": "Bakery & Snacks",
+   "name": "Butter Bread",
+   "price": 2000
+  },
+  {
+   "category": "Bakery & Snacks",
+   "name": "Sardine Bread",
+   "price": 2500
+  },
+  {
+   "category": "Bakery & Snacks",
    "name": "Meat Pie",
-   "price": 1000
+   "price": 1500
   },
   {
    "category": "Bakery & Snacks",
@@ -518,7 +518,7 @@
   {
    "category": "Bakery & Snacks",
    "name": "Kidney Pie",
-   "price": 1000
+   "price": 1500
   },
   {
    "category": "Bakery & Snacks",
@@ -533,7 +533,7 @@
   {
    "category": "Desserts",
    "name": "Exotic Fruit Salad",
-   "price": 5250,
+   "price": 6500,
    "tags": [
     "vegetarian"
    ]
@@ -541,7 +541,7 @@
   {
    "category": "Desserts",
    "name": "Sliced Fruit of Your Choice",
-   "price": 3675,
+   "price": 3500,
    "tags": [
     "vegetarian"
    ]
@@ -549,343 +549,343 @@
   {
    "category": "Hot Drinks",
    "name": "Tea, Coffee or Hot Chocolate",
-   "price": 1575
+   "price": 2000
   },
   {
    "category": "Hot Drinks",
    "name": "Espresso",
-   "price": 2100
+   "price": 3000
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Can or PET Soft Drink",
-   "price": 1212
+   "price": 1500
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Malt Drink",
-   "price": 1653
+   "price": 2000
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Mineral Water (large)",
-   "price": 1653
+   "price": 1500
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Mineral Water (small)",
-   "price": 1212
+   "price": 1000
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Yoghurt (1 litre)",
-   "price": 4961
+   "price": 5000
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Fruit Juice (1 litre)",
-   "price": 4410
+   "price": 5000
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Smoothie",
-   "price": 7350
+   "price": 8000
   },
   {
    "category": "Energy Drinks",
    "name": "Red Bull",
-   "price": 3150
+   "price": 4000
   },
   {
    "category": "Energy Drinks",
    "name": "Bullet Energy Drink",
-   "price": 3150
+   "price": 3500
   },
   {
    "category": "Cocktails & Mocktails",
    "name": "Chapman",
-   "price": 7350,
+   "price": 8000,
    "description": "Non-alcoholic."
   },
   {
    "category": "Cocktails & Mocktails",
    "name": "Screwdriver",
-   "price": 3150
+   "price": 9000
   },
   {
    "category": "Cocktails & Mocktails",
    "name": "Tequila Sunrise",
-   "price": 7350
+   "price": 11000
   },
   {
    "category": "Beer & Stout",
    "name": "Heineken or Budweiser",
-   "price": 2625
+   "price": 3500
   },
   {
    "category": "Beer & Stout",
    "name": "Star, Gulder, '33' or Desperados",
-   "price": 2205
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Ace Root or Orijin (large)",
-   "price": 2205
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Guinness Stout (600ml)",
-   "price": 2625
+   "price": 3000
   },
   {
    "category": "Beer & Stout",
    "name": "1960, Tiger or Harp",
-   "price": 2625
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Hero, Star Lite or Life",
-   "price": 2205
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Star Radler",
-   "price": 2205
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Snapp or Guinness Stout (300ml)",
-   "price": 2205
+   "price": 2000
   },
   {
    "category": "Beer & Stout",
    "name": "Orijin (medium) or Smirnoff Ice (300ml)",
-   "price": 2205
+   "price": 2000
   },
   {
    "category": "Beer & Stout",
    "name": "Guinness Stout (450ml)",
-   "price": 2415
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Guinness Smooth",
-   "price": 2205
+   "price": 2000
   },
   {
    "category": "Beer & Stout",
    "name": "Legend Stout (large)",
-   "price": 2625
+   "price": 2500
   },
   {
    "category": "Beer & Stout",
    "name": "Smirnoff Ice (600ml)",
-   "price": 2625
+   "price": 3000
   },
   {
    "category": "Wine",
    "name": "Thomas Barton Bordeaux (red)",
-   "price": 23100,
+   "price": 30000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Nederburg (red)",
-   "price": 17850,
+   "price": 35000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Four Cousins (red)",
-   "price": 24150,
+   "price": 24000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Carlo Rossi (red)",
-   "price": 15750,
+   "price": 22000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Drostdy-Hof (red)",
-   "price": 18900,
+   "price": 20000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Thomas Barton Graves Blanc (white)",
-   "price": 23100,
+   "price": 30000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Escudo Rojo (white)",
-   "price": 50400,
+   "price": 40000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Four Cousins (white)",
-   "price": 24150,
+   "price": 24000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Drostdy-Hof (white)",
-   "price": 18900,
+   "price": 20000,
    "description": "Per bottle."
   },
   {
    "category": "Wine",
    "name": "Four Cousins (rosé)",
-   "price": 24150,
+   "price": 24000,
    "description": "Per bottle."
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Moët & Chandon Brut",
-   "price": 166250
+   "price": 165000
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Moët & Chandon Rosé",
-   "price": 174999
+   "price": 185000
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Laurent-Perrier",
-   "price": 84000
+   "price": 130000
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Veuve Clicquot Rosé",
-   "price": 175573
+   "price": 195000
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Veuve Clicquot Brut",
-   "price": 175573
+   "price": 170000
   },
   {
    "category": "Champagne & Sparkling",
    "name": "André Rosé",
-   "price": 25557
+   "price": 30000
   },
   {
    "category": "Spirits",
    "name": "Bacardi",
-   "price": 7350
+   "price": 30000
   },
   {
    "category": "Spirits",
    "name": "Rémy Martin VSOP",
-   "price": 117249
+   "price": 150000
   },
   {
    "category": "Spirits",
    "name": "Hennessy XO",
-   "price": 466666
+   "price": 520000
   },
   {
    "category": "Spirits",
    "name": "Hennessy VSOP",
-   "price": 183750
+   "price": 180000
   },
   {
    "category": "Spirits",
    "name": "Hennessy VS",
-   "price": 148750
+   "price": 110000
   },
   {
    "category": "Spirits",
    "name": "Campari (100cl)",
-   "price": 56437
+   "price": 55000
   },
   {
    "category": "Spirits",
    "name": "Campari (70cl)",
-   "price": 43312
+   "price": 40000
   },
   {
    "category": "Spirits",
    "name": "Campari (20cl)",
-   "price": 16012
+   "price": 12000
   },
   {
    "category": "Spirits",
    "name": "Absolut Vodka",
-   "price": 12600
+   "price": 25000
   },
   {
    "category": "Spirits",
    "name": "Smirnoff Red",
-   "price": 12600
+   "price": 15000
   },
   {
    "category": "Spirits",
    "name": "Smirnoff Chocolate",
-   "price": 14175
+   "price": 15000
   },
   {
    "category": "Spirits",
    "name": "Magic Moments",
-   "price": 13650
+   "price": 18000
   },
   {
    "category": "Whisky",
    "name": "Glenfiddich 18 Year Old",
-   "price": 252000
+   "price": 230000
   },
   {
    "category": "Whisky",
    "name": "Glenfiddich 15 Year Old",
-   "price": 165900
+   "price": 160000
   },
   {
    "category": "Whisky",
    "name": "Macallan 15 Year Old",
-   "price": 110250
+   "price": 245000
   },
   {
    "category": "Whisky",
    "name": "Macallan 12 Year Old",
-   "price": 202125
+   "price": 175000
   },
   {
    "category": "Whisky",
    "name": "Jack Daniel's Single Barrel",
-   "price": 115500
+   "price": 120000
   },
   {
    "category": "Whisky",
    "name": "Johnnie Walker Red Label",
-   "price": 33600
+   "price": 40000
   },
   {
    "category": "Whisky",
    "name": "Johnnie Walker Black Label",
-   "price": 84000
+   "price": 70000
   },
   {
    "category": "Whisky",
    "name": "Johnnie Walker Double Black",
-   "price": 131250
+   "price": 95000
   },
   {
    "category": "Whisky",
    "name": "Jack Daniel's",
-   "price": 60373
+   "price": 65000
   },
   {
    "category": "Whisky",
    "name": "J&B",
-   "price": 47250
+   "price": 38000
   },
   {
    "category": "Whisky",
    "name": "The Famous Grouse",
-   "price": 44100
+   "price": 38000
   }
  ]
 }

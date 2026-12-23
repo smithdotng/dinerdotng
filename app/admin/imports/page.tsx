@@ -6,7 +6,7 @@ import { MenuItem } from '@/models/MenuItem';
 import { PLANS } from '@/lib/plans';
 import { fmtDate, naira } from '@/lib/format';
 import { VENUE_IMPORTS } from '@/lib/venueImport';
-import { dismissImportNoticeAction, importVenueAction } from '@/actions/admin';
+import { dismissImportNoticeAction, importVenueAction, syncVenuePricesAction } from '@/actions/admin';
 import { ConfirmButton } from '@/components/ClientBits';
 
 export const metadata = { title: 'Import venue' };
@@ -83,6 +83,13 @@ export default async function AdminImports() {
                                                     <button className="btn-dn btn-sm-dn"><i className="fas fa-file-import"></i> Import</button>
                                                 )}
                                             </form>
+                                            {spot && (
+                                                <form action={syncVenuePricesAction.bind(null, v.key)} className="mt-2">
+                                                    <ConfirmButton message={`Update the prices on ${v.spot.name}'s live menu from the file? Nothing else changes.`} className="btn-dn-outline btn-sm-dn">
+                                                        <i className="fas fa-tags"></i> Update prices
+                                                    </ConfirmButton>
+                                                </form>
+                                            )}
                                         </td>
                                     </tr>
                                 );

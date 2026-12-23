@@ -13,7 +13,7 @@ import { activatePayment, reconcilePayment } from '@/lib/subscription';
 import { notifySubscription } from '@/lib/notify';
 import { sendEmail, mailProvider } from '@/lib/mailer';
 import { getSession } from '@/lib/session';
-import { findVenueImport, runVenueImport } from '@/lib/venueImport';
+import { findVenueImport, runVenueImport, syncVenuePrices } from '@/lib/venueImport';
 
 const back = (fd: FormData) => (str(fd, 'back').startsWith('/admin') ? str(fd, 'back') : '/admin/spots');
 
@@ -117,6 +117,22 @@ export async function importVenueAction(key: string): Promise<void> {
     await session.save();
     revalidatePath('/', 'layout');
     redirect('/admin/imports');
+}
+
+/** Update only the prices of a venue's live menu from its import file. */
+export async function syncVenuePricesAction(key: string): Promise<void> {
+    await requireAdmin();
+    const data = findVenueImport(key);
+    if (!data) redirect(flashUrl('/admin/imports', 'error', 'That import file was not found.'));
+    let r;
+    try {
+        r = await syncVenuePrices(data!);
+    } catch (e) {
+        redirect(flashUrl('/admin/imports', 'error', `Price update failed: ${(e as Error).message}`));
+    }
+    revalidatePath('/', 'layout');
+    const missing = r!.notFound.length ? ` ${r!.notFound.length} not found on the live menu: ${r!.notFound.slice(0, 5).join(', ')}${r!.notFound.length > 5 ? '…' : ''}.` : '';
+    redirect(flashUrl('/admin/imports', 'success', `${r!.spotName}: ${r!.changed} prices updated (${r!.matched} items matched).${missing}`));
 }
 
 /** Hide the post-import notice (and the temporary password) once the admin has noted it. */
