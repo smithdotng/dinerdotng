@@ -174,8 +174,9 @@
   },
   {
    "category": "Breakfast",
-   "name": "Fried or Boiled Eggs (2 eggs)",
-   "price": 3000
+   "name": "Boiled Egg",
+   "price": 1575,
+   "renamedFrom": "Fried or Boiled Eggs (2 eggs)"
   },
   {
    "category": "Breakfast",
@@ -185,8 +186,14 @@
   },
   {
    "category": "Breakfast",
-   "name": "Egg Sauce or Fish Sauce",
-   "price": 3500
+   "name": "Egg Sauce",
+   "price": 4200,
+   "renamedFrom": "Egg Sauce or Fish Sauce"
+  },
+  {
+   "category": "Breakfast",
+   "name": "Fish Sauce",
+   "price": 8200
   },
   {
    "category": "Breakfast",
@@ -196,12 +203,12 @@
   {
    "category": "Breakfast",
    "name": "Moi Moi",
-   "price": 2000
+   "price": 1500
   },
   {
    "category": "Breakfast",
    "name": "Pancake",
-   "price": 5000
+   "price": 1575
   },
   {
    "category": "Salads",
@@ -299,8 +306,14 @@
   {
    "category": "Main Courses",
    "name": "Chicken Curry",
-   "price": 12000,
+   "price": 13650,
    "description": "Chicken sautéed with curry, ginger, boiled egg and garlic, served with stewed rice."
+  },
+  {
+   "category": "Main Courses",
+   "name": "Chicken Masala",
+   "price": 25000,
+   "description": "Must be booked at least 48 hours in advance."
   },
   {
    "category": "Main Courses",
@@ -350,7 +363,7 @@
   {
    "category": "Nigerian Delights",
    "name": "Meal with Croaker Fish",
-   "price": 15000,
+   "price": 14883,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
@@ -362,7 +375,7 @@
   {
    "category": "Nigerian Delights",
    "name": "Meal with Assorted Meat",
-   "price": 12500,
+   "price": 13781,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
@@ -374,7 +387,7 @@
   {
    "category": "Nigerian Delights",
    "name": "Meal with Goat Meat",
-   "price": 13500,
+   "price": 14883,
    "description": "Jollof, coconut or fried rice, or a soup (Edikaikong, Afang, Bitterleaf, Okro, Ofe Owerri, Oha, Egusi, Ogbono, White Soup or Fisherman Soup) with pounded yam, eba, semovita, wheat or oat meal."
   },
   {
@@ -487,8 +500,9 @@
   },
   {
    "category": "Bakery & Snacks",
-   "name": "Full Moon Loaf",
-   "price": 2500
+   "name": "Fullmoon Jumbo Bread",
+   "price": 2500,
+   "renamedFrom": "Full Moon Loaf"
   },
   {
    "category": "Bakery & Snacks",
@@ -503,12 +517,17 @@
   {
    "category": "Bakery & Snacks",
    "name": "Sardine Bread",
-   "price": 2500
+   "price": 2000
   },
   {
    "category": "Bakery & Snacks",
    "name": "Meat Pie",
-   "price": 1500
+   "price": 1000
+  },
+  {
+   "category": "Bakery & Snacks",
+   "name": "Chicken Pie",
+   "price": 1100
   },
   {
    "category": "Bakery & Snacks",
@@ -527,8 +546,9 @@
   },
   {
    "category": "Bakery & Snacks",
-   "name": "Chin Chin",
-   "price": 1000
+   "name": "Chin-Chin",
+   "price": 1200,
+   "renamedFrom": "Chin Chin"
   },
   {
    "category": "Desserts",
@@ -553,18 +573,20 @@
   },
   {
    "category": "Hot Drinks",
-   "name": "Espresso",
-   "price": 3000
+   "name": "Nespresso",
+   "price": 3000,
+   "renamedFrom": "Espresso"
   },
   {
    "category": "Soft Drinks, Water & Juice",
-   "name": "Can or PET Soft Drink",
-   "price": 1500
+   "name": "PET Soft Drink",
+   "price": 1312,
+   "renamedFrom": "Can or PET Soft Drink"
   },
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Malt Drink",
-   "price": 2000
+   "price": 1732
   },
   {
    "category": "Soft Drinks, Water & Juice",
@@ -574,17 +596,19 @@
   {
    "category": "Soft Drinks, Water & Juice",
    "name": "Mineral Water (small)",
-   "price": 1000
+   "price": 1102
   },
   {
    "category": "Soft Drinks, Water & Juice",
-   "name": "Yoghurt (1 litre)",
-   "price": 5000
+   "name": "Yoghurt",
+   "price": 5276,
+   "renamedFrom": "Yoghurt (1 litre)"
   },
   {
    "category": "Soft Drinks, Water & Juice",
-   "name": "Fruit Juice (1 litre)",
-   "price": 5000
+   "name": "Packed Fruit Juice",
+   "price": 4725,
+   "renamedFrom": "Fruit Juice (1 litre)"
   },
   {
    "category": "Soft Drinks, Water & Juice",
