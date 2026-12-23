@@ -47,6 +47,8 @@ export interface VenueImport {
         reservations?: { enabled: boolean; openTime: string; closeTime: string; slotMinutes: number; maxPartySize: number; note?: string };
     };
     categories: string[];
+    /** Names of items to delete from the live menu when the menu is updated from the file. */
+    removed?: string[];
     /** renamedFrom: the item's previous name, so a price/name update can find and rename it on the live menu. */
     items: { category: string; name: string; renamedFrom?: string; description?: string; price: number; tags?: string[]; available?: boolean }[];
 }
@@ -195,18 +197,31 @@ export interface PriceSyncResult {
     changed: number;
     renamed: number;
     added: string[];
+    removed: number;
 }
 
 /**
  * Update the prices, names and order of a venue's live menu items from its import file,
  * and add items the file has that the live menu doesn't. Items are matched by category and
  * name (or by renamedFrom), case-insensitive. Photos, descriptions, availability and
- * owner-added items of existing items are left untouched; nothing is deleted.
+ * owner-added items are left untouched. Only items named in the file's `removed` list are
+ * deleted. The menu note (reservations.note) and category order are refreshed too.
  */
 export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResult> {
     await connectDB();
-    const spot = await Spot.findOne({ slug: data.spot.slug }).select('name');
+    const spot = await Spot.findOne({ slug: data.spot.slug });
     if (!spot) throw new Error(`${data.spot.name} has not been imported yet.`);
+    const lc = (n: string) => n.trim().toLowerCase();
+    let removed = 0;
+    if (data.removed?.length) {
+        const names = new Set(data.removed.map(lc));
+        const doomed = (await MenuItem.find({ spot: spot._id }).select('name').lean()).filter((m) => names.has(lc(m.name)));
+        if (doomed.length) removed = (await MenuItem.deleteMany({ _id: { $in: doomed.map((m) => m._id) } })).deletedCount;
+    }
+    const note = data.spot.reservations?.note;
+    if (note !== undefined && spot.reservations && spot.reservations.note !== note) spot.set('reservations.note', note);
+    spot.set('menuCategories', data.categories);
+    await spot.save();
     const key = (category: string, name: string) => `${category.trim().toLowerCase()}|${name.trim().toLowerCase()}`;
     const live = await MenuItem.find({ spot: spot._id }).select('category name price order').lean();
     const byKey = new Map(live.map((m) => [key(m.category, m.name), m]));
@@ -245,5 +260,5 @@ export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResul
     }
     if (ops.length) await MenuItem.bulkWrite(ops as never);
     if (inserts.length) await MenuItem.insertMany(inserts);
-    return { spotName: spot.name, matched, changed: ops.length, renamed, added };
+    return { spotName: spot.name, matched, changed: ops.length, renamed, added, removed };
 }

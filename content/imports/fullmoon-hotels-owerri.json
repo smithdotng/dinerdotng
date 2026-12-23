@@ -108,7 +108,7 @@
    "closeTime": "22:00",
    "slotMinutes": 30,
    "maxPartySize": 12,
-   "note": "For buffets, groups larger than 12 or private events, please call the hotel. Prices exclude VAT and service charge."
+   "note": "For buffets, groups larger than 12 or private events, please call the hotel. All prices include VAT and service charge."
   }
  },
  "categories": [
@@ -164,11 +164,6 @@
   },
   {
    "category": "Breakfast",
-   "name": "Bacon",
-   "price": 4000
-  },
-  {
-   "category": "Breakfast",
    "name": "Baked Beans",
    "price": 3000
   },
@@ -197,11 +192,6 @@
   },
   {
    "category": "Breakfast",
-   "name": "Kidney and Liver Sauce",
-   "price": 6500
-  },
-  {
-   "category": "Breakfast",
    "name": "Moi Moi",
    "price": 1500
   },
@@ -227,27 +217,9 @@
   },
   {
    "category": "Salads",
-   "name": "Russian Salad",
-   "price": 8500,
-   "description": "Parboiled diced Irish potato, carrot and green beans with mayonnaise dressing.",
-   "tags": [
-    "vegetarian"
-   ]
-  },
-  {
-   "category": "Salads",
    "name": "Coleslaw",
    "price": 3000,
    "description": "Carrot and cabbage with mayonnaise dressing.",
-   "tags": [
-    "vegetarian"
-   ]
-  },
-  {
-   "category": "Salads",
-   "name": "Green Salad",
-   "price": 7000,
-   "description": "Lettuce, green pepper and green olives with vinaigrette.",
    "tags": [
     "vegetarian"
    ]
@@ -278,21 +250,6 @@
   },
   {
    "category": "Sandwiches & Burgers",
-   "name": "Full Moon Burger",
-   "price": 13000,
-   "description": "Beef on a soft sesame bun with lettuce, tomato, onion rings and mayonnaise, topped with cheese, fried egg or bacon.",
-   "tags": [
-    "chef"
-   ]
-  },
-  {
-   "category": "Sandwiches & Burgers",
-   "name": "Full Moon Club Sandwich",
-   "price": 12500,
-   "description": "Triple-decker with lettuce, mayonnaise and sliced chicken breast, served with chips."
-  },
-  {
-   "category": "Sandwiches & Burgers",
    "name": "Mini Club Sandwich",
    "price": 7500,
    "description": "Double-decker sandwich served with chips."
@@ -317,36 +274,9 @@
   },
   {
    "category": "Main Courses",
-   "name": "Mixed Grill",
-   "price": 15000,
-   "description": "Traditional Nigerian skewers grilled over an open fire with spicy African herbs."
-  },
-  {
-   "category": "Main Courses",
-   "name": "Full Moon Chef's Special Braised",
-   "price": 13500,
-   "description": "Assorted proteins with your choice of carbohydrate.",
-   "tags": [
-    "chef"
-   ]
-  },
-  {
-   "category": "Main Courses",
    "name": "Chicken Brochette",
    "price": 13000,
    "description": "Marinated chicken skewer with vegetables and French fries or fried rice."
-  },
-  {
-   "category": "Main Courses",
-   "name": "Grilled Prawns",
-   "price": 22000,
-   "description": "With fried rice or potatoes and peri-peri sauce."
-  },
-  {
-   "category": "Main Courses",
-   "name": "Grilled Fillet Steak",
-   "price": 22000,
-   "description": "Grilled to your taste with rosemary tomatoes, roasted vegetables and mustard sauce."
   },
   {
    "category": "Nigerian Delights",
@@ -437,15 +367,6 @@
   },
   {
    "category": "Shawarma & Grills",
-   "name": "Peppered Gizzard",
-   "price": 8000,
-   "description": "Garnished with vegetables.",
-   "tags": [
-    "spicy"
-   ]
-  },
-  {
-   "category": "Shawarma & Grills",
    "name": "Peppered Chicken",
    "price": 9000,
    "description": "Garnished with vegetables.",
@@ -506,16 +427,6 @@
   },
   {
    "category": "Bakery & Snacks",
-   "name": "Coconut Bread",
-   "price": 2000
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Butter Bread",
-   "price": 2000
-  },
-  {
-   "category": "Bakery & Snacks",
    "name": "Sardine Bread",
    "price": 2000
   },
@@ -528,21 +439,6 @@
    "category": "Bakery & Snacks",
    "name": "Chicken Pie",
    "price": 1100
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Super Roll",
-   "price": 1200
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Kidney Pie",
-   "price": 1500
-  },
-  {
-   "category": "Bakery & Snacks",
-   "name": "Sausage Roll",
-   "price": 1500
   },
   {
    "category": "Bakery & Snacks",
@@ -643,48 +539,65 @@
   },
   {
    "category": "Beer & Stout",
-   "name": "Heineken or Budweiser",
-   "price": 3500
+   "name": "Heineken",
+   "price": 3675,
+   "renamedFrom": "Heineken or Budweiser"
   },
   {
    "category": "Beer & Stout",
-   "name": "Star, Gulder, '33' or Desperados",
-   "price": 2500
+   "name": "Budweiser",
+   "price": 2625
   },
   {
    "category": "Beer & Stout",
-   "name": "Ace Root or Orijin (large)",
-   "price": 2500
+   "name": "Star, Gulder or '33'",
+   "price": 2500,
+   "renamedFrom": "Star, Gulder, '33' or Desperados"
+  },
+  {
+   "category": "Beer & Stout",
+   "name": "Desperados",
+   "price": 2675
+  },
+  {
+   "category": "Beer & Stout",
+   "name": "Orijin Beer (big)",
+   "price": 2415,
+   "renamedFrom": "Ace Root or Orijin (large)"
   },
   {
    "category": "Beer & Stout",
    "name": "Guinness Stout (600ml)",
-   "price": 3000
+   "price": 3675
   },
   {
    "category": "Beer & Stout",
-   "name": "1960, Tiger or Harp",
-   "price": 2500
+   "name": "Tiger",
+   "price": 2415,
+   "renamedFrom": "1960, Tiger or Harp"
   },
   {
    "category": "Beer & Stout",
-   "name": "Hero, Star Lite or Life",
-   "price": 2500
+   "name": "Hero or Life",
+   "price": 2415,
+   "renamedFrom": "Hero, Star Lite or Life"
   },
   {
    "category": "Beer & Stout",
    "name": "Star Radler",
-   "price": 2500
+   "price": 2625
   },
   {
    "category": "Beer & Stout",
-   "name": "Snapp or Guinness Stout (300ml)",
-   "price": 2000
+   "name": "Guinness Stout (300ml)",
+   "price": 2000,
+   "renamedFrom": "Snapp or Guinness Stout (300ml)"
   },
   {
    "category": "Beer & Stout",
-   "name": "Orijin (medium) or Smirnoff Ice (300ml)",
-   "price": 2000
+   "name": "Smirnoff Ice (300ml)",
+   "price": 2000,
+   "renamedFrom": "Orijin (medium) or Smirnoff Ice (300ml)"
   },
   {
    "category": "Beer & Stout",
@@ -694,7 +607,7 @@
   {
    "category": "Beer & Stout",
    "name": "Guinness Smooth",
-   "price": 2000
+   "price": 2625
   },
   {
    "category": "Beer & Stout",
@@ -709,13 +622,7 @@
   {
    "category": "Wine",
    "name": "Thomas Barton Bordeaux (red)",
-   "price": 30000,
-   "description": "Per bottle."
-  },
-  {
-   "category": "Wine",
-   "name": "Nederburg (red)",
-   "price": 35000,
+   "price": 47250,
    "description": "Per bottle."
   },
   {
@@ -727,13 +634,7 @@
   {
    "category": "Wine",
    "name": "Carlo Rossi (red)",
-   "price": 22000,
-   "description": "Per bottle."
-  },
-  {
-   "category": "Wine",
-   "name": "Drostdy-Hof (red)",
-   "price": 20000,
+   "price": 31500,
    "description": "Per bottle."
   },
   {
@@ -745,20 +646,8 @@
   },
   {
    "category": "Wine",
-   "name": "Thomas Barton Graves Blanc (white)",
-   "price": 30000,
-   "description": "Per bottle."
-  },
-  {
-   "category": "Wine",
    "name": "Four Cousins (white)",
    "price": 24000,
-   "description": "Per bottle."
-  },
-  {
-   "category": "Wine",
-   "name": "Drostdy-Hof (white)",
-   "price": 20000,
    "description": "Per bottle."
   },
   {
@@ -770,12 +659,12 @@
   {
    "category": "Champagne & Sparkling",
    "name": "Moët & Chandon Brut",
-   "price": 165000
+   "price": 167895
   },
   {
    "category": "Champagne & Sparkling",
    "name": "Moët & Chandon Rosé",
-   "price": 185000
+   "price": 173250
   },
   {
    "category": "Champagne & Sparkling",
@@ -790,7 +679,7 @@
   {
    "category": "Champagne & Sparkling",
    "name": "Veuve Clicquot Brut",
-   "price": 170000
+   "price": 176400
   },
   {
    "category": "Champagne & Sparkling",
@@ -800,7 +689,7 @@
   {
    "category": "Spirits",
    "name": "Bacardi",
-   "price": 30000
+   "price": 31500
   },
   {
    "category": "Spirits",
@@ -838,39 +727,9 @@
    "price": 12000
   },
   {
-   "category": "Spirits",
-   "name": "Absolut Vodka",
-   "price": 25000
-  },
-  {
-   "category": "Spirits",
-   "name": "Smirnoff Red",
-   "price": 15000
-  },
-  {
-   "category": "Spirits",
-   "name": "Smirnoff Chocolate",
-   "price": 15000
-  },
-  {
-   "category": "Spirits",
-   "name": "Magic Moments",
-   "price": 18000
-  },
-  {
    "category": "Whisky",
    "name": "Glenfiddich 18 Year Old",
-   "price": 230000
-  },
-  {
-   "category": "Whisky",
-   "name": "Glenfiddich 15 Year Old",
-   "price": 160000
-  },
-  {
-   "category": "Whisky",
-   "name": "Macallan 15 Year Old",
-   "price": 245000
+   "price": 367500
   },
   {
    "category": "Whisky",
@@ -885,7 +744,7 @@
   {
    "category": "Whisky",
    "name": "Johnnie Walker Red Label",
-   "price": 40000
+   "price": 45150
   },
   {
    "category": "Whisky",
@@ -901,16 +760,36 @@
    "category": "Whisky",
    "name": "Jack Daniel's",
    "price": 65000
-  },
-  {
-   "category": "Whisky",
-   "name": "J&B",
-   "price": 38000
-  },
-  {
-   "category": "Whisky",
-   "name": "The Famous Grouse",
-   "price": 38000
   }
+ ],
+ "removed": [
+  "Bacon",
+  "Kidney and Liver Sauce",
+  "Russian Salad",
+  "Green Salad",
+  "Full Moon Burger",
+  "Full Moon Club Sandwich",
+  "Mixed Grill",
+  "Full Moon Chef's Special Braised",
+  "Grilled Prawns",
+  "Grilled Fillet Steak",
+  "Peppered Gizzard",
+  "Coconut Bread",
+  "Butter Bread",
+  "Super Roll",
+  "Kidney Pie",
+  "Sausage Roll",
+  "Nederburg (red)",
+  "Drostdy-Hof (red)",
+  "Thomas Barton Graves Blanc (white)",
+  "Drostdy-Hof (white)",
+  "Absolut Vodka",
+  "Smirnoff Red",
+  "Smirnoff Chocolate",
+  "Magic Moments",
+  "Macallan 15 Year Old",
+  "Glenfiddich 15 Year Old",
+  "J&B",
+  "The Famous Grouse"
  ]
 }
