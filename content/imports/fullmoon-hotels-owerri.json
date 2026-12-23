@@ -113,6 +113,7 @@
  },
  "categories": [
   "Breakfast",
+  "Floating Breakfast",
   "Salads",
   "Soups & Native Corner",
   "Sandwiches & Burgers",
@@ -199,6 +200,33 @@
    "category": "Breakfast",
    "name": "Pancake",
    "price": 1575
+  },
+  {
+   "category": "Floating Breakfast",
+   "name": "The Classic (1 person)",
+   "price": 46500,
+   "description": "4 pancakes with banana and honey, toast with omelette, or vegetable bread with 2 sausages; 2 beef kebab sticks; fruit bowl; fresh juice; tea or coffee; chicken pie; popcorn or lollipop; water. Pool access for 1. Served in the pool; book at least 24 hours ahead (48 recommended). Add-ons such as cakes and extra drinks priced on request.",
+   "tags": [
+    "new"
+   ]
+  },
+  {
+   "category": "Floating Breakfast",
+   "name": "The Signature (1 person)",
+   "price": 78000,
+   "description": "Grilled chicken kebab, fruit platter, fries with ketchup, coleslaw, chicken sandwich or vegetable pasta with boiled egg, a mocktail or cocktail, popcorn, chocolate and shortbread, meat pie, water. Pool access for 1. Served in the pool; book at least 24 hours ahead (48 recommended). Add-ons such as cakes and extra drinks priced on request."
+  },
+  {
+   "category": "Floating Breakfast",
+   "name": "The Brunch for Two",
+   "price": 120000,
+   "description": "Each guest picks a rice or pasta main with plantain, moi moi or coleslaw; grilled chicken, turkey or goat; fruit platter; 2 meat or chicken pies; 2 glasses of wine; 2 fresh juices; cookies or shortbread; water. Pool access for 2. Served in the pool; book at least 24 hours ahead (48 recommended). Add-ons such as cakes and extra drinks priced on request."
+  },
+  {
+   "category": "Floating Breakfast",
+   "name": "The Luxe Experience (2 people)",
+   "price": 150000,
+   "description": "Rice or pasta mains with sides; grilled chicken, turkey or goat; peppered snails; omelette, toast, sausages and beans; premium fruit platter; pies; a bottle of wine; 2 smoothies; treats; water; 2 swimwear sets. Pool access for 2. Served in the pool; book at least 24 hours ahead (48 recommended). Add-ons such as cakes and extra drinks priced on request."
   },
   {
    "category": "Salads",
