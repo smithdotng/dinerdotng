@@ -47,7 +47,8 @@ export interface VenueImport {
         reservations?: { enabled: boolean; openTime: string; closeTime: string; slotMinutes: number; maxPartySize: number; note?: string };
     };
     categories: string[];
-    items: { category: string; name: string; description?: string; price: number; tags?: string[]; available?: boolean }[];
+    /** renamedFrom: the item's previous name, so a price/name update can find and rename it on the live menu. */
+    items: { category: string; name: string; renamedFrom?: string; description?: string; price: number; tags?: string[]; available?: boolean }[];
 }
 
 /** Every curated venue file. Add new ones here after dropping the JSON into content/imports. */
@@ -192,33 +193,44 @@ export interface PriceSyncResult {
     spotName: string;
     matched: number;
     changed: number;
+    renamed: number;
     notFound: string[];
 }
 
 /**
- * Update only the prices of a venue's live menu from its import file.
- * Items are matched by category and name (case-insensitive); everything else
- * (photos, descriptions, availability, owner-added items) is left untouched.
+ * Update the prices, names and order of a venue's live menu items from its import file.
+ * Items are matched by category and name (or by renamedFrom), case-insensitive. Photos,
+ * descriptions, availability and owner-added items are left untouched.
  */
 export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResult> {
     await connectDB();
     const spot = await Spot.findOne({ slug: data.spot.slug }).select('name');
     if (!spot) throw new Error(`${data.spot.name} has not been imported yet.`);
     const key = (category: string, name: string) => `${category.trim().toLowerCase()}|${name.trim().toLowerCase()}`;
-    const live = await MenuItem.find({ spot: spot._id }).select('category name price').lean();
+    const live = await MenuItem.find({ spot: spot._id }).select('category name price order').lean();
     const byKey = new Map(live.map((m) => [key(m.category, m.name), m]));
-    const ops: { updateOne: { filter: { _id: unknown }; update: { $set: { price: number } } } }[] = [];
+    const ops: { updateOne: { filter: { _id: unknown }; update: { $set: Record<string, unknown> } } }[] = [];
     const notFound: string[] = [];
+    const counters: Record<string, number> = {};
     let matched = 0;
+    let renamed = 0;
     for (const it of data.items) {
-        const m = byKey.get(key(it.category, it.name));
+        const order = (counters[it.category] = (counters[it.category] || 0) + 1);
+        const m = byKey.get(key(it.category, it.name)) || (it.renamedFrom ? byKey.get(key(it.category, it.renamedFrom)) : undefined);
         if (!m) {
             notFound.push(it.name);
             continue;
         }
         matched++;
-        if (m.price !== it.price) ops.push({ updateOne: { filter: { _id: m._id }, update: { $set: { price: it.price } } } });
+        const set: Record<string, unknown> = {};
+        if (m.price !== it.price) set.price = it.price;
+        if (m.name !== it.name) {
+            set.name = it.name;
+            renamed++;
+        }
+        if (m.order !== order) set.order = order;
+        if (Object.keys(set).length) ops.push({ updateOne: { filter: { _id: m._id }, update: { $set: set } } });
     }
     if (ops.length) await MenuItem.bulkWrite(ops as never);
-    return { spotName: spot.name, matched, changed: ops.length, notFound };
+    return { spotName: spot.name, matched, changed: ops.length, renamed, notFound };
 }

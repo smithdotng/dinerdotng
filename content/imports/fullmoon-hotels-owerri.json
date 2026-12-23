@@ -714,14 +714,15 @@
   },
   {
    "category": "Wine",
-   "name": "Thomas Barton Graves Blanc (white)",
-   "price": 30000,
-   "description": "Per bottle."
+   "name": "Escudo Rojo (red)",
+   "price": 40000,
+   "description": "Per bottle.",
+   "renamedFrom": "Escudo Rojo (white)"
   },
   {
    "category": "Wine",
-   "name": "Escudo Rojo (white)",
-   "price": 40000,
+   "name": "Thomas Barton Graves Blanc (white)",
+   "price": 30000,
    "description": "Per bottle."
   },
   {
