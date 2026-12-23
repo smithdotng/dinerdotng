@@ -187,3 +187,38 @@ export async function runVenueImport(data: VenueImport): Promise<ImportResult> {
         planEnds: spot.subscription?.currentPeriodEnd || null
     };
 }
+
+export interface PriceSyncResult {
+    spotName: string;
+    matched: number;
+    changed: number;
+    notFound: string[];
+}
+
+/**
+ * Update only the prices of a venue's live menu from its import file.
+ * Items are matched by category and name (case-insensitive); everything else
+ * (photos, descriptions, availability, owner-added items) is left untouched.
+ */
+export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResult> {
+    await connectDB();
+    const spot = await Spot.findOne({ slug: data.spot.slug }).select('name');
+    if (!spot) throw new Error(`${data.spot.name} has not been imported yet.`);
+    const key = (category: string, name: string) => `${category.trim().toLowerCase()}|${name.trim().toLowerCase()}`;
+    const live = await MenuItem.find({ spot: spot._id }).select('category name price').lean();
+    const byKey = new Map(live.map((m) => [key(m.category, m.name), m]));
+    const ops: { updateOne: { filter: { _id: unknown }; update: { $set: { price: number } } } }[] = [];
+    const notFound: string[] = [];
+    let matched = 0;
+    for (const it of data.items) {
+        const m = byKey.get(key(it.category, it.name));
+        if (!m) {
+            notFound.push(it.name);
+            continue;
+        }
+        matched++;
+        if (m.price !== it.price) ops.push({ updateOne: { filter: { _id: m._id }, update: { $set: { price: it.price } } } });
+    }
+    if (ops.length) await MenuItem.bulkWrite(ops as never);
+    return { spotName: spot.name, matched, changed: ops.length, notFound };
+}
