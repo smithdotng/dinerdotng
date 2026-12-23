@@ -194,13 +194,14 @@ export interface PriceSyncResult {
     matched: number;
     changed: number;
     renamed: number;
-    notFound: string[];
+    added: string[];
 }
 
 /**
- * Update the prices, names and order of a venue's live menu items from its import file.
- * Items are matched by category and name (or by renamedFrom), case-insensitive. Photos,
- * descriptions, availability and owner-added items are left untouched.
+ * Update the prices, names and order of a venue's live menu items from its import file,
+ * and add items the file has that the live menu doesn't. Items are matched by category and
+ * name (or by renamedFrom), case-insensitive. Photos, descriptions, availability and
+ * owner-added items of existing items are left untouched; nothing is deleted.
  */
 export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResult> {
     await connectDB();
@@ -210,7 +211,8 @@ export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResul
     const live = await MenuItem.find({ spot: spot._id }).select('category name price order').lean();
     const byKey = new Map(live.map((m) => [key(m.category, m.name), m]));
     const ops: { updateOne: { filter: { _id: unknown }; update: { $set: Record<string, unknown> } } }[] = [];
-    const notFound: string[] = [];
+    const added: string[] = [];
+    const inserts: Record<string, unknown>[] = [];
     const counters: Record<string, number> = {};
     let matched = 0;
     let renamed = 0;
@@ -218,7 +220,17 @@ export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResul
         const order = (counters[it.category] = (counters[it.category] || 0) + 1);
         const m = byKey.get(key(it.category, it.name)) || (it.renamedFrom ? byKey.get(key(it.category, it.renamedFrom)) : undefined);
         if (!m) {
-            notFound.push(it.name);
+            added.push(it.name);
+            inserts.push({
+                spot: spot._id,
+                category: it.category,
+                name: it.name,
+                description: it.description || undefined,
+                price: it.price,
+                tags: (it.tags || []).filter((t): t is Tag => TAGS.includes(t as Tag)),
+                available: it.available !== false,
+                order
+            });
             continue;
         }
         matched++;
@@ -232,5 +244,6 @@ export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResul
         if (Object.keys(set).length) ops.push({ updateOne: { filter: { _id: m._id }, update: { $set: set } } });
     }
     if (ops.length) await MenuItem.bulkWrite(ops as never);
-    return { spotName: spot.name, matched, changed: ops.length, renamed, notFound };
+    if (inserts.length) await MenuItem.insertMany(inserts);
+    return { spotName: spot.name, matched, changed: ops.length, renamed, added };
 }
