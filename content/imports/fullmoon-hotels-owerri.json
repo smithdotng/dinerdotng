@@ -764,9 +764,19 @@
    "price": 12000
   },
   {
+   "category": "Spirits",
+   "name": "Absolut Vodka",
+   "price": 25000
+  },
+  {
    "category": "Whisky",
    "name": "Glenfiddich 18 Year Old",
    "price": 367500
+  },
+  {
+   "category": "Whisky",
+   "name": "Macallan 15 Year Old",
+   "price": 245000
   },
   {
    "category": "Whisky",
@@ -820,11 +830,9 @@
   "Drostdy-Hof (red)",
   "Thomas Barton Graves Blanc (white)",
   "Drostdy-Hof (white)",
-  "Absolut Vodka",
   "Smirnoff Red",
   "Smirnoff Chocolate",
   "Magic Moments",
-  "Macallan 15 Year Old",
   "Glenfiddich 15 Year Old",
   "J&B",
   "The Famous Grouse"
