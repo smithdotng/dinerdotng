@@ -205,7 +205,7 @@ export interface PriceSyncResult {
  * and add items the file has that the live menu doesn't. Items are matched by category and
  * name (or by renamedFrom), case-insensitive. Photos, descriptions, availability and
  * owner-added items are left untouched. Only items named in the file's `removed` list are
- * deleted. The menu note (reservations.note) and category order are refreshed too.
+ * deleted. The listing description, menu note (reservations.note) and category order are refreshed too.
  */
 export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResult> {
     await connectDB();
@@ -220,6 +220,7 @@ export async function syncVenuePrices(data: VenueImport): Promise<PriceSyncResul
     }
     const note = data.spot.reservations?.note;
     if (note !== undefined && spot.reservations && spot.reservations.note !== note) spot.set('reservations.note', note);
+    if (data.spot.description && spot.description !== data.spot.description) spot.set('description', data.spot.description);
     spot.set('menuCategories', data.categories);
     await spot.save();
     const key = (category: string, name: string) => `${category.trim().toLowerCase()}|${name.trim().toLowerCase()}`;
